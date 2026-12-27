@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.bagaboo.next.itch",
+  "channel": "stable",
+  "versionCode": 10000,
+  "versionName": "1.0.0",
+  "minimumOnlineVersionCode": 10000,
+  "releaseDate": "2026-12-26",
+  "downloadUrl": "https://zbyniu20.itch.io/bagaboo-next-itch-edition",
+  "apkSizeBytes": 117360880,
+  "sha256": "4c38d0fe5060186dd93c7c585316e23b8d4c4e01c3ce3b44c67628cf5a62c098",
+  "changelog": {
+    "en": "First Itch Edition release.\nThe same game as the Meta edition, installed as a separate app with its own saves.\nBuilt-in update check with a QR code to the download page.",
+    "pl": "Pierwsze wydanie Itch Edition.\nTa sama gra co w wersji Meta, instalowana jako osobna aplikacja z własnym zapisem.\nWbudowane sprawdzanie aktualizacji z kodem QR do strony pobierania.",
+    "de": "Erste Veröffentlichung der Itch Edition.\nDasselbe Spiel wie die Meta-Version, als eigene App mit eigenen Spielständen.\nEingebaute Update-Prüfung mit QR-Code zur Download-Seite."
+  }
+}
